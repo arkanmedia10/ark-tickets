@@ -1,0 +1,53 @@
+* { box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    margin: 0;
+    background: #f7f8fb;
+    color: #222;
+}
+.banner {
+    background: #111827;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 0 16px;
+}
+.event-list { padding: 20px 0; }
+.event-card {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 12px;
+    align-items: center;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+.event-card img {
+    width: 120px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.event-card h3 { margin: 0 0 6px 0; }
+.event-detail img { max-width: 100%; border-radius: 8px; display:block; margin-bottom:10px; }
+button {
+    padding: 10px 16px;
+    background: #0066ff;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+button:hover { opacity: 0.95; }
+.checkout-form label { display: block; margin-bottom: 12px; }
+.checkout-form input { width: 100%; padding: 8px; margin-top:6px; border-radius:6px; border:1px solid #ddd; }
+.summary { background:#fff; padding:10px; border-radius:8px; margin:12px 0; }
+.ticket { text-align:center; background:#fff; padding:20px; border-radius:12px; box-shadow: 0 1px 6px rgba(0,0,0,.06); }
+.ticket img { width:180px; height:180px; object-fit:contain; margin:12px 0; background:#fff; padding:6px; border-radius:8px; }
+.small { color:#666; font-size:14px; }

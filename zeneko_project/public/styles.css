@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: white;
+}
+
+.header {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+}
+
+.logo {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #6d00ff, #ff0080);
+}
+
+.events {
+    padding: 20px;
+}
+
+.event-card {
+    background: #1a1a1a;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 10px #000;
+}
+
+.event-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.price {
+    font-size: 22px;
+    color: #00ff9d;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #ff0080;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    margin-top: 10px;
+    cursor: pointer;
+    color: white;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #ff4da6;
+}
